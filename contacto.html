@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Solicitud de acceso al repositorio completo de ensayos y resultados YD22.">
+    <title>Repositorio YD22 | Solicitar acceso</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body data-page="contacto">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+      <nav class="topbar" aria-label="Navegacion principal">
+        <a class="brand" href="index.html"><span class="brand-mark">YD22</span><span><strong>Repositorio YD22</strong><small>Solicitud</small></span></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+        <div class="nav-links" id="mainNav">
+          <a href="index.html" data-nav="inicio">Inicio</a>
+          <a href="catalogo.html" data-nav="catalogo">Catalogo</a>
+          <a href="resultados.html" data-nav="resultados">Resultados</a>
+          <a href="metodologia.html" data-nav="metodologia">Metodologia</a>
+          <a class="nav-cta" href="contacto.html" data-nav="contacto">Solicitar acceso</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="contact-hero reveal">
+        <div>
+          <p class="eyebrow">Solicitud de acceso</p>
+          <h1>Solicita que se te compartan todos los ensayos y resultados</h1>
+          <p>Rellena tus datos y el motivo. Al enviar, se abrira tu cliente de correo con el mensaje preparado para Pablo.</p>
+        </div>
+        <aside>
+          <strong>Destino</strong>
+          <span>pablo.hernandez10@alu.uclm.es</span>
+        </aside>
+      </section>
+
+      <section class="contact-layout reveal">
+        <form class="access-form" id="accessForm">
+          <label>
+            <span>Nombre completo</span>
+            <input name="name" type="text" autocomplete="name" required placeholder="Tu nombre">
+          </label>
+          <label>
+            <span>Correo electronico</span>
+            <input name="email" type="email" autocomplete="email" required placeholder="tu.correo@dominio.com">
+          </label>
+          <label>
+            <span>Institucion o empresa</span>
+            <input name="organization" type="text" autocomplete="organization" placeholder="Universidad, empresa o grupo">
+          </label>
+          <label>
+            <span>Motivo de la solicitud</span>
+            <select name="reason" required>
+              <option value="">Selecciona un motivo</option>
+              <option>Revision academica</option>
+              <option>Consulta tecnica</option>
+              <option>Reproduccion de resultados</option>
+              <option>Colaboracion o investigacion</option>
+              <option>Otro motivo</option>
+            </select>
+          </label>
+          <label class="full">
+            <span>Mensaje</span>
+            <textarea name="message" rows="7" required placeholder="Explica brevemente por que necesitas acceder a los ensayos y resultados completos."></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="button primary" type="submit">Preparar correo</button>
+            <a class="button ghost" href="mailto:pablo.hernandez10@alu.uclm.es">Correo directo</a>
+          </div>
+          <p class="form-note" id="formNote">El envio se realiza mediante tu aplicacion de correo. No se almacenan datos en esta web.</p>
+        </form>
+
+        <div class="request-preview">
+          <p class="eyebrow">Mensaje generado</p>
+          <h2>Solicitud de comparticion</h2>
+          <p>El correo pedira formalmente que se comparta con el usuario el repositorio completo de ensayos, resultados y archivos asociados al TFG.</p>
+          <div class="mail-card">
+            <strong>Asunto</strong>
+            <span>Solicitud de acceso al repositorio completo de ensayos YD22</span>
+          </div>
+          <div class="mail-card">
+            <strong>Incluye</strong>
+            <span>Nombre, correo, institucion, motivo, mensaje y peticion expresa de acceso.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div><strong>Solicitud</strong><span>Formulario via mailto</span></div>
+      <div><strong>Privacidad</strong><span>Sin almacenamiento local ni backend</span></div>
+      <div><strong>Destino</strong><span>pablo.hernandez10@alu.uclm.es</span></div>
+    </footer>
+
+    <script src="data/inventory.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

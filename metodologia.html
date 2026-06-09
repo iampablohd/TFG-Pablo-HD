@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Metodologia y trazabilidad del repositorio de ensayos YD22.">
+    <title>Repositorio YD22 | Metodologia</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body data-page="metodologia">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+      <nav class="topbar" aria-label="Navegacion principal">
+        <a class="brand" href="index.html"><span class="brand-mark">YD22</span><span><strong>Repositorio YD22</strong><small>Metodologia</small></span></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+        <div class="nav-links" id="mainNav">
+          <a href="index.html" data-nav="inicio">Inicio</a>
+          <a href="catalogo.html" data-nav="catalogo">Catalogo</a>
+          <a href="resultados.html" data-nav="resultados">Resultados</a>
+          <a href="metodologia.html" data-nav="metodologia">Metodologia</a>
+          <a class="nav-cta" href="contacto.html" data-nav="contacto">Solicitar acceso</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero reveal">
+        <p class="eyebrow">Trazabilidad completa</p>
+        <h1>Una ruta clara desde el banco de ensayo hasta la memoria final</h1>
+        <p>La estructura diferencia adquisicion, procesado, validacion y publicacion para que cada resultado sea localizable y defendible.</p>
+      </section>
+
+      <section class="process-layout reveal">
+        <ol class="timeline">
+          <li><strong>Adquisicion</strong><span>INCA, Indimicro y Raptor como fuentes principales.</span></li>
+          <li><strong>Procesado</strong><span>MATLAB, hojas Excel y matrices .mat para calculo y normalizacion.</span></li>
+          <li><strong>Validacion</strong><span>Repetitividad, IMEP, ciclo base y crank angle.</span></li>
+          <li><strong>Publicacion</strong><span>Figuras, tablas, anexos y memoria LaTeX.</span></li>
+        </ol>
+        <div class="structure-board" id="treeGrid"></div>
+      </section>
+
+      <section class="handoff-section reveal">
+        <div class="handoff-copy">
+          <p class="eyebrow">Entrega limpia</p>
+          <h2>Separacion entre repositorio bruto, web y memoria</h2>
+          <p>La web no mezcla archivos pesados con la presentacion. Sirve como indice profesional y como punto de solicitud para compartir los ensayos completos.</p>
+        </div>
+        <div class="handoff-panel">
+          <article><span>01</span><strong>Datos originales</strong><p>Se mantienen en la carpeta de ensayos para conservar trazabilidad.</p></article>
+          <article><span>02</span><strong>Resultados curados</strong><p>Se muestran como figuras y entradas filtrables del catalogo.</p></article>
+          <article><span>03</span><strong>Acceso controlado</strong><p>El usuario solicita por correo que se le comparta el conjunto completo.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div><strong>Metodologia</strong><span>Adquisicion, procesado y validacion</span></div>
+      <div><strong>Catalogo</strong><span><a href="catalogo.html">Abrir inventario</a></span></div>
+      <div><strong>Solicitud</strong><span><a href="contacto.html">Pedir acceso</a></span></div>
+    </footer>
+
+    <script src="data/inventory.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

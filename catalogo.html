@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Catalogo navegable de ensayos YD22 por combustible, modo y bloque de resultados.">
+    <title>Repositorio YD22 | Catalogo</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body data-page="catalogo">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+      <nav class="topbar" aria-label="Navegacion principal">
+        <a class="brand" href="index.html"><span class="brand-mark">YD22</span><span><strong>Repositorio YD22</strong><small>Catalogo</small></span></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+        <div class="nav-links" id="mainNav">
+          <a href="index.html" data-nav="inicio">Inicio</a>
+          <a href="catalogo.html" data-nav="catalogo">Catalogo</a>
+          <a href="resultados.html" data-nav="resultados">Resultados</a>
+          <a href="metodologia.html" data-nav="metodologia">Metodologia</a>
+          <a class="nav-cta" href="contacto.html" data-nav="contacto">Solicitar acceso</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero compact reveal">
+        <p class="eyebrow">Catalogo navegable</p>
+        <h1>Ensayos ordenados por combustible, modo y bloque</h1>
+        <p>Filtra el inventario para localizar ciclos base, indicados, IMEP, repetitividad y resultados finales.</p>
+      </section>
+
+      <section class="catalog-section reveal">
+        <div class="toolbar pro-toolbar">
+          <label class="search">
+            <span>Buscar</span>
+            <input id="searchInput" type="search" placeholder="combustible, modo, carpeta...">
+          </label>
+          <label><span>Combustible</span><select id="fuelFilter"><option value="all">Todos</option></select></label>
+          <label><span>Modo</span><select id="modeFilter"><option value="all">Todos</option></select></label>
+          <label><span>Bloque</span><select id="blockFilter"><option value="all">Todos</option></select></label>
+        </div>
+
+        <div class="catalog-layout">
+          <aside class="side-panel">
+            <h2>Estado</h2>
+            <div class="mini-stats">
+              <div><strong id="visibleCount">0</strong><span>visibles</span></div>
+              <div><strong id="fuelCount">0</strong><span>combustibles</span></div>
+              <div><strong id="modeCount">0</strong><span>modos</span></div>
+            </div>
+            <h2>Bloques</h2>
+            <div class="block-list" id="blockList"></div>
+          </aside>
+          <div class="catalog-content">
+            <div class="card-grid" id="cards"></div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Nombre</th>
+                    <th>Combustible</th>
+                    <th>Modo</th>
+                    <th>Bloque</th>
+                    <th>Archivos</th>
+                    <th>Ruta</th>
+                  </tr>
+                </thead>
+                <tbody id="tableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div><strong>Catalogo</strong><span>Datos filtrables y trazables</span></div>
+      <div><strong>Inventario</strong><span>Excel, PNG, MAT y FIG</span></div>
+      <div><strong>Acceso</strong><span><a href="contacto.html">Solicitar repositorio completo</a></span></div>
+    </footer>
+
+    <script src="data/inventory.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

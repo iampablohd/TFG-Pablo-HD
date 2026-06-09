@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Repositorio web del TFG YD22: ensayos, resultados, diagnostico termodinamico y solicitud de acceso.">
+    <title>Repositorio YD22 | Inicio</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body data-page="inicio">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+      <nav class="topbar" aria-label="Navegacion principal">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">YD22</span>
+          <span>
+            <strong>Repositorio YD22</strong>
+            <small>TFG · UCLM</small>
+          </span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+        <div class="nav-links" id="mainNav">
+          <a href="index.html" data-nav="inicio">Inicio</a>
+          <a href="catalogo.html" data-nav="catalogo">Catalogo</a>
+          <a href="resultados.html" data-nav="resultados">Resultados</a>
+          <a href="metodologia.html" data-nav="metodologia">Metodologia</a>
+          <a class="nav-cta" href="contacto.html" data-nav="contacto">Solicitar acceso</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="home-hero">
+        <div class="hero-media motion-card">
+          <img src="assets/img/banco-yd22.png" alt="Motor diesel YD22 acoplado a freno dinamometrico">
+        </div>
+        <div class="hero-layer">
+          <p class="eyebrow">Repositorio tecnico del TFG</p>
+          <h1>Ensayos YD22 con combustibles de aviacion y fracciones renovables</h1>
+          <p>Una interfaz web para explorar datos, resultados y figuras del diagnostico termodinamico del motor.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="catalogo.html">Explorar catalogo</a>
+            <a class="button ghost" href="contacto.html">Pedir acceso completo</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="metric-strip reveal" aria-label="Resumen del repositorio">
+        <article><strong data-stat="files">1917</strong><span>archivos indexados</span></article>
+        <article><strong data-stat="excel">813</strong><span>hojas Excel</span></article>
+        <article><strong data-stat="figures">795</strong><span>figuras PNG</span></article>
+        <article><strong data-stat="mat">244</strong><span>matrices MATLAB</span></article>
+      </section>
+
+      <section class="cinema-grid reveal">
+        <a class="cinema-tile tall" href="resultados.html">
+          <img src="assets/img/radar-desviacion.png" alt="Radar de desviacion porcentual frente a diesel">
+          <span>Comparativa global</span>
+          <strong>Radar frente a Diesel</strong>
+        </a>
+        <a class="cinema-tile" href="resultados.html#inca">
+          <img src="assets/img/inca-diesel.png" alt="Senal CAO e inyeccion equivalente">
+          <span>Senales INCA</span>
+          <strong>Inyeccion y mezcla</strong>
+        </a>
+        <a class="cinema-tile dark" href="metodologia.html">
+          <span>Trazabilidad</span>
+          <strong>De adquisicion a publicacion</strong>
+          <p>INCA, Indimicro, Raptor, MATLAB, Excel, figuras y memoria.</p>
+        </a>
+      </section>
+
+      <section class="editorial-section reveal">
+        <div>
+          <p class="eyebrow">Diseñado para defender el trabajo</p>
+          <h2>Una web que funciona como escaparate y como indice operativo</h2>
+        </div>
+        <div class="editorial-copy">
+          <p>La portada resume el proyecto, el catalogo permite localizar ensayos, resultados muestra las graficas clave y la pagina de solicitud prepara un correo formal para compartir el repositorio completo.</p>
+          <a class="text-link" href="resultados.html">Ver narrativa de resultados</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div><strong>Repositorio YD22</strong><span>Prestaciones y diagnostico termodinamico</span></div>
+      <div><strong>Autor</strong><span>Pablo Hernandez Dolon</span></div>
+      <div><strong>Contacto</strong><span>pablo.hernandez10@alu.uclm.es</span></div>
+    </footer>
+
+    <script src="data/inventory.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

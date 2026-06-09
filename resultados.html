@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Resultados principales del repositorio de ensayos YD22.">
+    <title>Repositorio YD22 | Resultados</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body data-page="resultados">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+      <nav class="topbar" aria-label="Navegacion principal">
+        <a class="brand" href="index.html"><span class="brand-mark">YD22</span><span><strong>Repositorio YD22</strong><small>Resultados</small></span></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+        <div class="nav-links" id="mainNav">
+          <a href="index.html" data-nav="inicio">Inicio</a>
+          <a href="catalogo.html" data-nav="catalogo">Catalogo</a>
+          <a href="resultados.html" data-nav="resultados">Resultados</a>
+          <a href="metodologia.html" data-nav="metodologia">Metodologia</a>
+          <a class="nav-cta" href="contacto.html" data-nav="contacto">Solicitar acceso</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="result-hero reveal">
+        <div>
+          <p class="eyebrow">Resultados principales</p>
+          <h1>Graficas clave para explicar el comportamiento frente a Diesel</h1>
+        </div>
+        <img src="assets/img/radar-desviacion.png" alt="Radar de desviacion porcentual frente a diesel">
+      </section>
+
+      <section class="story-scroll">
+        <article class="story-panel reveal" id="inca">
+          <div>
+            <span>01</span>
+            <h2>Senal CAO e inyeccion equivalente</h2>
+            <p>La senal INCA permite conectar mando, evento de inyeccion y condiciones de mezcla por modo de funcionamiento.</p>
+          </div>
+          <img src="assets/img/inca-diesel.png" alt="Senal CAO e inyeccion equivalente por modo">
+        </article>
+        <article class="story-panel reveal">
+          <div>
+            <span>02</span>
+            <h2>ROHR y MFB</h2>
+            <p>El procesado indicado resume tasa de liberacion de calor y fraccion de masa quemada para interpretar la combustion.</p>
+          </div>
+          <img src="assets/img/mfb-ai-modo-a.png" alt="ROHR y MFB en modo A">
+        </article>
+        <article class="story-panel reveal">
+          <div>
+            <span>03</span>
+            <h2>Consumo especifico e IMEP</h2>
+            <p>Las metricas agregadas comparan energia, eficiencia y presion media efectiva indicada entre combustibles.</p>
+          </div>
+          <div class="duo-images">
+            <img src="assets/img/consumo-especifico.png" alt="Consumo especifico">
+            <img src="assets/img/imep-medias.png" alt="IMEP medias y desviacion">
+          </div>
+        </article>
+      </section>
+
+      <section class="gallery-section reveal">
+        <div>
+          <p class="eyebrow">Galeria tecnica</p>
+          <h2>Figuras integradas</h2>
+        </div>
+        <div class="gallery" id="gallery"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div><strong>Resultados</strong><span>Radar, INCA, ROHR, MFB, consumo e IMEP</span></div>
+      <div><strong>Siguiente</strong><span><a href="metodologia.html">Ver metodologia</a></span></div>
+      <div><strong>Acceso</strong><span><a href="contacto.html">Solicitar archivos completos</a></span></div>
+    </footer>
+
+    <script src="data/inventory.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
