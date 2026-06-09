@@ -1,0 +1,22 @@
+{
+  "summary": {
+    "totalFiles": 1917,
+    "excel": 813,
+    "png": 795,
+    "mat": 244,
+    "fig": 63,
+    "sourceRoot": "C:/Users/2face/OneDrive - Universidad de Castilla-La Mancha/Escritorio/Codex/TFGPAblo1312/Excel de IndiCom/Repositorio Ensayos"
+  },
+  "blocks": [
+    { "name": "Repetitividad", "count": 457 },
+    { "name": "INDICADOS", "count": 345 },
+    { "name": "1. TFG RESULTS", "count": 290 },
+    { "name": "comprobaciones Repetitvidad", "count": 227 },
+    { "name": "CRANK ANGLE OVERLAPING", "count": 207 },
+    { "name": "CYCLE BASE", "count": 206 },
+    { "name": "CRANK ANGLE", "count": 98 },
+    { "name": "IMEP", "count": 71 },
+    { "name": "Inca", "count": 19 }
+  ],
+  "note": "El archivo operativo para la web es data/inventory.js. Este JSON replica el resumen para consumo externo."
+}
